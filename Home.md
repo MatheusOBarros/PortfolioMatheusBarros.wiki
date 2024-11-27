@@ -1,37 +1,62 @@
-# Portfólio Multigraf
+1. Introdução
+Este repositório contém o código-fonte de um portfólio pessoal desenvolvido em HTML e CSS. O site apresenta projetos gráficos, design de produto e links para redes sociais profissionais, sendo ideal para designers e criativos que buscam mostrar seu trabalho online.
 
-![Imagem de cabeçalho](https://i.pinimg.com/736x/bd/7b/d2/bd7bd2360e660527f54242d485db9fd4.jpg)
+2. Estrutura Geral do Código
+O arquivo HTML está organizado com uma abordagem limpa e modular, separando conteúdo (HTML) e estilização (CSS). O layout foi projetado para ser responsivo, com suporte a dispositivos móveis.
 
-## Sobre Matheus Barros
+HTML: Estrutura e conteúdo principal.
+CSS Inline: Estilização diretamente no <style> dentro do documento HTML.
+3. Seções do Site
+3.1 Header (Cabeçalho)
+Elemento principal: <header>.
+Inclui uma imagem de cabeçalho destacada (.header-image) para apresentar o tema visual do portfólio.
+Estilização: Centralização com espaçamento inferior.
+3.2 Perfil e Introdução
+Classe: .profile-section.
+Apresenta uma foto de perfil circular e informações pessoais (nome, idade, área de estudo e especializações).
+Componentes:
+Foto de perfil: <img>.
+Texto: <h2> e <p>.
+Estilização:
+Alinhamento horizontal (flex).
+Margens e espaçamento para separação visual.
+3.3 Itens do Portfólio
+Classe: .portfolio-item.
+Exibe projetos com:
+Imagem clicável (<a> com <img>).
+Título do projeto (<h3>).
+Descrição (<p>).
+Botão para mais informações (.button).
+Estilização:
+Centralização e espaçamento entre os itens.
+Efeito de "zoom" na imagem ao passar o mouse (hover).
+3.4 Seção Final e Redes Sociais
+Classe: .final-section.
+Apresenta uma imagem de fundo e ícones de redes sociais clicáveis.
+Redes sociais disponíveis:
+LinkedIn
+Behance
+Instagram
+Estilização:
+Ícones com efeito de escala ao passar o mouse.
+3.5 Rodapé
+Elemento principal: <footer>.
+Inclui direitos autorais, uma mensagem de autoria e espaço para adicionar links extras (opcional).
+Estilização:
+Fundo escuro e texto claro.
+Centralização do conteúdo.
+4. Estilização (CSS)
+O código CSS define a aparência do site:
 
-Prazer, sou **Matheus**, tenho 23 anos e sou estudante de bacharelado em Design. Trabalho em três áreas principais: **Design Gráfico**, **Videomaker** e **Design de Produto**.
-
-![Imagem de perfil](https://i.pinimg.com/736x/6f/50/8e/6f508e18cb4d95f722210241424b11f0.jpg)
-
-## Projetos
-
-### Projeto Gráfico
-
-[![Projeto Gráfico](https://i.pinimg.com/736x/88/fc/1d/88fc1db4de856ad506d9bc6bf5b7aed0.jpg)](https://link-projeto-grafico.com)
-
-Combinando criatividade, impacto visual e uma comunicação eficaz, cada peça gráfica reflete uma abordagem inovadora e orientada para resultados. Nos projetos desenvolvidos, é evidente o cuidado com a escolha de tipografias, a harmonia das cores e o destaque aos elementos principais.
-
-[Saiba Mais no Behance](https://www.behance.net/matheusoliveira280)
-
-### Projeto de Produto
-
-[![Projeto de Produto](https://i.pinimg.com/736x/c9/54/6b/c9546b03153e91e1ce75ff753f9863cb.jpg)](https://link-projeto-grafico.com)
-
-Cada produto desenvolvido demonstra uma profunda compreensão das etapas de criação, desde o conceito inicial até a execução final. O processo artesanal, evidenciado nas imagens, reflete um compromisso com a qualidade e a precisão em cada detalhe.
-
-[Saiba Mais no Behance](https://www.behance.net/matheusoliveira280)
-
-## Contato
-
-![Imagem final do portfólio](https://i.pinimg.com/736x/4f/1b/6b/4f1b6b10beff29b3b0e4b3e97383f637.jpg)
-
-Você pode me encontrar nas redes sociais:
-
-- [LinkedIn](https://www.linkedin.com/in/matheus-oliveira-510395293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- [Behance](https://www.behance.net/matheusoliveira280)
-- [Instagram](https://www.instagram.com/pokiosan_/profilecard/?igsh=dnRodHlwOTZpNWlm)
+Corpo (body):
+Fonte padrão: Arial, sans-serif.
+Fundo cinza claro (#f4f4f4).
+Componentes específicos:
+.container: Largura máxima de 800px, centralizado, com fundo branco e sombra.
+.header-image: Redimensionamento automático para ajuste ao tamanho do container.
+Botões: Cor azul com efeito hover para escurecimento.
+5. Como Personalizar
+Trocar imagens: Atualize os atributos src nas tags <img>.
+Alterar textos: Modifique o conteúdo entre as tags <h2>, <h3>, <p> e <footer>.
+Adicionar projetos: Replique o bloco .portfolio-item com novos links, imagens e descrições.
+Cores e fontes: Ajuste as propriedades CSS no bloco <style>.
