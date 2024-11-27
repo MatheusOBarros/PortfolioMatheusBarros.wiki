@@ -5,6 +5,7 @@
 <meta charset="UTF-8">: Define o conjunto de caracteres como UTF-8.
 <meta name="viewport" content="width=device-width, initial-scale=1.0">: Ajusta a escala e layout para dispositivos móveis.
 <title>: Define o título exibido na aba do navegador.
+
 2. Estilos CSS
 Estilos Gerais:
 body: Define uma fonte padrão (Arial), remove margens/padding e aplica um fundo claro.
@@ -19,6 +20,7 @@ Seção Final:
 .social-icons: Ícones sociais com efeito de ampliação ao passar o mouse.
 Rodapé:
 Fundo preto com texto branco e links opcionais para políticas ou redes sociais.
+
 3. Seções do Site
 Header
 Inclui uma imagem de cabeçalho ampla que dá o tom visual do portfólio.
@@ -37,6 +39,7 @@ Imagem de encerramento: Elemento visual para concluir a navegação.
 Ícones sociais:
 LinkedIn, Behance, e Instagram com links configurados para abrir em nova aba.
 Ícones ajustados para tamanhos consistentes e interativos.
+
 4. Rodapé
 Mensagem de copyright: Atribui os direitos ao criador.
 Personalização: Inclui uma frase motivacional que reforça a autoria do site.
@@ -54,6 +57,7 @@ O arquivo HTML está organizado com uma abordagem limpa e modular, separando con
 
 HTML: Estrutura e conteúdo principal.
 CSS Inline: Estilização diretamente no <style> dentro do documento HTML.
+
 3. Seções do Site
 3.1 Header (Cabeçalho)
 Elemento principal: <header>.
@@ -93,9 +97,9 @@ Inclui direitos autorais, uma mensagem de autoria e espaço para adicionar links
 Estilização:
 Fundo escuro e texto claro.
 Centralização do conteúdo.
+
 4. Estilização (CSS)
 O código CSS define a aparência do site:
-
 Corpo (body):
 Fonte padrão: Arial, sans-serif.
 Fundo cinza claro (#f4f4f4).
@@ -103,6 +107,7 @@ Componentes específicos:
 .container: Largura máxima de 800px, centralizado, com fundo branco e sombra.
 .header-image: Redimensionamento automático para ajuste ao tamanho do container.
 Botões: Cor azul com efeito hover para escurecimento.
+
 5. Como Personalizar
 Trocar imagens: Atualize os atributos src nas tags <img>.
 Alterar textos: Modifique o conteúdo entre as tags <h2>, <h3>, <p> e <footer>.
